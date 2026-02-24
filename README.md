@@ -119,4 +119,4 @@ Este projeto foi criado para praticar:
 ## Autora
 
 Gabriela Reis
-Estudante de Engenharia de Software | Python | Automação |
+Estudante de Engenharia de Software 
